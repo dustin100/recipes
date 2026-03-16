@@ -1,0 +1,26 @@
+{
+  "slug": "baked-french-fries",
+  "title": "Best Baked French Fries",
+  "description": "Crispy, golden oven fries with a clever sugar trick that draws out moisture for a better texture — no deep fryer needed.",
+  "servings": 4,
+  "prepTime": "10 mins",
+  "cookTime": "40 mins",
+  "tags": ["sides", "vegetarian", "quick"],
+  "ingredients": [
+    "Cooking spray",
+    "6 Yukon Gold potatoes, cut into thick fries",
+    "1 tbsp white sugar",
+    "¼ cup extra-virgin olive oil",
+    "1 tsp garlic powder, or more to taste",
+    "1 tsp salt, or more to taste",
+    "1 tsp ground black pepper, or more to taste"
+  ],
+  "instructions": [
+    "Preheat oven to 425°F (220°C). Line a baking sheet with foil and spray with cooking spray.",
+    "Place the cut potatoes in a colander and sprinkle the sugar over them. Set aside for 20 to 30 minutes until liquid is released. Drain and pat the potatoes very dry.",
+    "Add the potatoes, olive oil, garlic powder, salt, and pepper to a large resealable bag. Seal and toss until evenly coated.",
+    "Spread the fries in a single layer on the prepared baking sheet, leaving space around each one.",
+    "Bake for 20 minutes, then flip the fries and continue baking until crisp and golden, about 20 more minutes."
+  ],
+  "notes": "The sugar draws out moisture from the potatoes, which is the key to a crispier fry without deep frying. Make sure the fries are not touching on the pan — crowding causes steaming rather than crisping. Baking time may vary depending on how thick you cut them."
+}

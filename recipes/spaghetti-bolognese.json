@@ -1,0 +1,39 @@
+{
+  "slug": "spaghetti-bolognese",
+  "title": "Spaghetti Bolognese",
+  "description": "A rich, thick meat sauce with real depth of flavour — great in 30 minutes, incredible after a slow simmer.",
+  "servings": 5,
+  "prepTime": "10 mins",
+  "cookTime": "30 mins",
+  "tags": ["pasta", "beef", "dinner", "italian"],
+  "ingredients": [
+    "1½ tbsp olive oil",
+    "2 garlic cloves, minced",
+    "1 onion, finely chopped",
+    "1 carrot, finely chopped",
+    "1 lb (500g) ground beef, or half pork half beef",
+    "½ cup (125ml) dry red wine (or beef broth)",
+    "2 beef bouillon cubes, crumbled",
+    "1 (28-oz / 800g) can crushed tomatoes",
+    "2 tbsp tomato paste",
+    "2 tsp Worcestershire sauce",
+    "2 dried bay leaves",
+    "2 sprigs fresh thyme (or ½ tsp dried thyme or oregano)",
+    "¾ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp white sugar, if needed",
+    "400g (13 oz) spaghetti",
+    "Parmesan and fresh parsley, to serve"
+  ],
+  "instructions": [
+    "Heat olive oil in a large pot or deep skillet over medium-high. Add the onion, carrot, and garlic and cook for about 3 minutes, until softened and light golden.",
+    "Turn heat to high. Add the beef and cook, breaking it up as you go, until browned.",
+    "Add the red wine. Bring to a simmer and cook for about 1 minute, scraping the bottom of the pot, until the alcohol smell is gone.",
+    "Add the crushed tomatoes, tomato paste, Worcestershire sauce, bouillon cubes, bay leaves, thyme, salt, and pepper. Stir well, bring to a simmer, then reduce to medium so it bubbles gently.",
+    "Cook uncovered for 20 to 30 minutes, stirring occasionally and adding a splash of water if the sauce gets too thick. Taste and add sugar if the tomatoes are on the sour side. Remove bay leaves.",
+    "Meanwhile, bring a large pot of salted water to a boil. Cook spaghetti until 1 minute shy of al dente. Reserve a mug of pasta water, then drain.",
+    "Add the pasta to the bolognese sauce with about ½ cup of the reserved pasta water over medium heat. Toss for 1 to 2 minutes until the sauce thickens and clings to the spaghetti.",
+    "Divide into bowls and top with Parmesan and parsley."
+  ],
+  "notes": "For a slow-cooked version, add ¾ cup water at step 4, cover with a lid, and simmer on very low heat for 2 to 2½ hours — the meat becomes incredibly tender and the flavour deepens significantly. The sauce keeps well in the fridge for 4 days and freezes perfectly."
+}
